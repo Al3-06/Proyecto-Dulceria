@@ -1,0 +1,221 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@1,100&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@1,300&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Roboto+Slab:wght@600&display=swap');
+
+*{
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+body{
+    padding: 0 10px;
+    background-color: lightblue;
+}
+
+/*Carrusel*/
+  
+.carousel-inner img {
+    height: 500px;
+}
+.titulo-carrusel{
+    color: white;
+    background-color: rgba(138, 138, 138, 0.608);
+    width: 30%;
+    border-radius: .5em;
+    margin: auto;
+    font-size: 3em;
+}
+
+
+/*Lo más vendido*/
+.lo_mas_vendido_titulo{
+    margin-top: 5em;
+    text-align: center;
+    font-size: 4em;
+    font-family: 'Josefin Sans', sans-serif;
+}
+.lo_mas_vendido{
+    display: flex;
+    flex-wrap: wrap;
+}
+.lo_mas_vendido ul{
+    display: flex;
+    margin: 0;
+    padding: 0;
+}
+.lo_mas_vendido li{
+    flex-grow: 1f 1f 1f 1f;
+    font-family: 'Roboto Slab', serif;
+    width: 23%;
+    list-style: none;
+    margin: 25px auto 25px
+}
+.lo_mas_vendido img{
+    width: 100%;
+    height: 50%;
+}
+@media(max-width:750px){
+    .lo_mas_vendido_titulo{
+        font-size: 2.5em;
+    }
+    .lo_mas_vendido li svg .bi-star-fill{
+        width: 1;
+        height: 1;
+    }
+    .lo_mas_vendido h3{
+        font-size: 1.1em;
+    }
+    .lo_mas_vendido p{
+        font-size: .8em;
+    }
+}
+
+/*Top 1 de cada pais*/
+.top_cada_pais_titulo{
+    text-align: center;
+    margin-top: 250px;
+    margin-bottom: 50px;
+    font-size: 4em;
+    font-family: 'Josefin Sans', sans-serif;
+}
+.top_cada_pais{
+    display: grid;
+}
+.top_cada_pais ul{
+    display: grid;
+    grid-template-columns: 45% 45%;
+    gap: 35px;
+    justify-content: center;
+    align-content: center;
+    padding: 0;
+    margin: auto;
+}
+.top_cada_pais li{
+    text-align: center;
+    list-style: none;
+    padding: 10px;
+    margin: 25px auto 25px;
+    font-family: 'Roboto Slab', serif;
+    background-color: rgb(221, 246, 255);
+    border-radius: 1em;
+    transition: .5s;
+    cursor: pointer;
+}
+.top_cada_pais li:hover{
+    background-color: rgb(188, 188, 188);
+}
+.top_cada_pais img{
+    height: 50%;
+    width: 80%;
+}
+.top_cada_pais p{
+    margin: 30px auto;
+    font-size: 1.3em;
+}
+@media(max-width:900px){
+    .top_cada_pais ul{
+        grid-template-columns: 100%;
+    }
+    .top_cada_pais li{
+        margin-bottom: 50px;
+    }
+}
+
+.eslogan{
+    background-color: black;
+    color: white;
+    text-align: center;
+    font-size: 3em;
+    font-family: cursive;
+    opacity: .5;
+    margin-top: 150px;
+}
+
+/*Pie de pagina*/
+.pie_pag{
+    bottom: 0;
+    position: static;
+    margin-top: 100px;
+    height: 230px;
+    width: 100%;
+}
+.info_pie_pag{
+    text-align: center;
+    height: 100%;
+    width: 100%;
+    
+}
+.soporte_pago_pie_pag{
+    float: left;
+    padding-left: 100px;
+}
+.titulo_pie_pag_targetas{
+    color: black;
+    font-size: 1.5;
+}
+.logos_targetas{
+    height: 40px;
+    margin: 5px;
+}
+.titulo_pie_pag_siguenos{
+    color: black;
+    font-size: 1.5;
+}
+.siguenos_pie_pag{
+    float: left;
+    padding-left: 200px;
+}
+.pie_pag_iconos_siguenos{
+    font-size: 2em;
+    border-radius: 5em;
+    color: rgb(146, 146, 146);
+    margin-right: 15px;
+    cursor: pointer;
+    transition: .7s;
+}
+.pie_pag_iconos_siguenos:hover{
+    color: black;
+}
+.contactos{
+    float: right;
+    margin-right: 120px;
+    font-size: 15px;
+}
+.divisor_pie_pag{
+    background-color: gray;
+    height: 2px;
+    width: 100%;
+}
+.titulo_pie_pag_2{
+    color: black;
+    font-size: 1.5;
+    margin: 15px 0 25px 25px;
+}
+.info_pie_pag_2{
+    height: 100px;
+    width: 100%;
+}
+.paises_produccion{
+    float: left;
+    font-size: 15px;
+    width: 100%;
+}
+.lista_paises_produccion{
+    float: left;
+    text-decoration: underline;
+    margin-left: 30px;
+}
+.terminos_y_condiciones a{
+    float: right;
+    font-size: 25px;
+    text-decoration: none;
+    margin-right: 25px;
+    color: rgb(146, 146, 146);
+    transition: .7s;
+}
+.terminos_y_condiciones a:hover{
+    text-decoration: overline;
+    color: black;
+}
